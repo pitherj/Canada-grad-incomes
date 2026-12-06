@@ -20,8 +20,8 @@
 #   below), because the cloud workspace could not reach statcan.gc.ca.
 #   This R script applies the same rules. If StatCan has not revised the
 #   tables, the file it writes should have the SHA-256 checksum recorded in
-#   data/provenance.json. The filtering logic was tested on a small synthetic
-#   file, but this script has NOT yet been run against the live StatCan files.
+#   data/provenance.json. Verified 2026-12-06: run against the live StatCan
+#   files, this script reproduced the extract byte for byte (same SHA-256).
 #
 # RUN FROM  the statcan-infographic/ folder (set it as the working directory).
 # PACKAGES  readr, dplyr, purrr, stringr, digest (all on CRAN)

@@ -7,7 +7,8 @@
 #   every number it shows comes from that JSON file.
 #
 # INPUT   scripts/infographic_template.html, data/figure_data.json
-# OUTPUT  output/index.html  (open in any web browser)
+# OUTPUT  docs/grad-earnings/index.html  (open in any web browser; GitHub Pages
+#         publishes everything in docs/ as a website)
 #
 # RUN FROM  the statcan-infographic/ folder, after 02_figure_data.R.
 # =============================================================================
@@ -19,6 +20,7 @@ json     <- paste(readLines("data/figure_data.json", warn = FALSE, encoding = "U
 stopifnot(sum(grepl("__DATA__", template, fixed = TRUE)) == 1)
 page <- sub("__DATA__", json, template, fixed = TRUE)
 
-dir.create("output", showWarnings = FALSE)
-writeLines(page, "output/index.html", useBytes = TRUE)
-message("Wrote output/index.html")
+out_dir <- file.path("docs", "grad-earnings")
+dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
+writeLines(page, file.path(out_dir, "index.html"), useBytes = TRUE)
+message("Wrote ", file.path(out_dir, "index.html"))

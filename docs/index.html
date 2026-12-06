@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canadian graduate incomes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* Landing page: lists each infographic in this repository.
+   To add a new one, put it in its own subfolder of docs/ (e.g. docs/new-topic/index.html)
+   and copy one <li> block below. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef0f2);
+  --mute:light-dark(#5b6670,#9aa4ad);--line:light-dark(#e3e7eb,#2a3138);--plane:light-dark(#f5f7f9,#161b21);--slab:#ffd84a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px)}
+h1{font-size:clamp(30px,4.4vw,44px);line-height:1.05;font-weight:800;margin:0 0 12px}
+p{max-width:68ch;margin:0 0 12px}
+ul{list-style:none;padding:0;margin:28px 0;display:grid;gap:14px}
+li a{display:block;padding:18px 20px;border-radius:6px;background:var(--plane);color:inherit;text-decoration:none;border-left:6px solid var(--slab)}
+li a:hover,li a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+li b{display:block;font-size:20px;font-weight:800;margin-bottom:4px}
+li span{color:var(--mute);font-size:14px}
+footer{border-top:1px solid var(--line);margin-top:32px;padding-top:16px;font-size:13px;color:var(--mute)}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Canadian graduate incomes</h1>
+  <p>Infographics built only from Statistics Canada data on what college and university graduates earn after graduation. Each one lists the tables it uses, and the data and R code behind it are in the repository.</p>
+  <ul>
+    <li><a href="grad-earnings/">
+      <b>Graduates' earnings by credential and field</b>
+      <span>Median employment income 2, 5 and 10 years after graduation, by level, field of study and gender. Graduating classes 2010 to 2022. Tables 37-10-0281-01, 37-10-0279-01 and 37-10-0285-01 (released 24 June 2026).</span>
+    </a></li>
+  </ul>
+  <footer>
+    <p>Adapted from Statistics Canada data tables as listed on each page. This does not constitute an endorsement by Statistics Canada of this product. Used under the <a href="https://www.statcan.gc.ca/en/terms-conditions/open-licence">Statistics Canada Open Licence</a>.</p>
+    <p><a href="https://github.com/pitherj/Canada-grad-incomes">Data, code and method on GitHub</a></p>
+  </footer>
+</div>
+</body>
+</html>

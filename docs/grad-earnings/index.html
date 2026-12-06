@@ -58,6 +58,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 details{margin-top:14px}summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
 summary:focus-visible{outline:2px solid var(--c-bach);outline-offset:2px}
 .scroll{overflow-x:auto}
+.foot{border-top:1px solid var(--line);font-size:13px;color:var(--mute)}.foot p{max-width:90ch}.foot a{color:inherit}
 code{overflow-wrap:anywhere;font-size:13px}
 #tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 9px;border-radius:4px;opacity:0;transition:opacity .1s;z-index:9;max-width:260px}
 @media(prefers-reduced-motion:reduce){#tip{transition:none}}
@@ -148,7 +149,7 @@ code{overflow-wrap:anywhere;font-size:13px}
     <ul>
       <li><b>Not a true follow-up of individuals.</b> The slope chart joins three "snapshot" tables for the same graduating class. Each snapshot re-selects who is counted (for example, graduates back in school full time are dropped that year), so the three points are not exactly the same people. Statistics Canada also publishes properly linked follow-up tables (37-10-0287-01), which were not used here.</li>
       <li><b>College coverage.</b> National totals leave out Ontario college graduates for 2010 to 2013, and a few other early college groups, so the college line before 2014 is not comparable with later years.</li>
-      <li><b>Extraction check.</b> The full tables were read on 6 December 2026 and filtered to the rows shown. The extract was checksum-verified after transfer. The R script that repeats the download (01_download_extract.R) was tested on a small synthetic file but has not yet been run against the live Statistics Canada files.</li>
+      <li><b>Extraction check.</b> The full tables were downloaded on 6 December 2026 and filtered to the rows shown by the R script in this project's repository. Two independent extractions (in-browser code and the R script) gave byte-identical results, confirmed by checksum.</li>
       <li>Statistics Canada notes these data are revised each year, and medians are rounded to the nearest $100.</li>
     </ul>
   </div>
@@ -156,6 +157,11 @@ code{overflow-wrap:anywhere;font-size:13px}
     <div class="scroll"><table id="tbl"><thead><tr><th>Chart</th><th>Group</th><th class="n">Median ($)</th><th class="n">Graduates behind median</th></tr></thead><tbody></tbody></table></div>
   </details>
 </div></section>
+
+<footer class="band foot"><div class="wrap">
+  <p>Adapted from Statistics Canada, Tables 37-10-0281-01, 37-10-0279-01 and 37-10-0285-01 (graduating classes 2010 to 2022), released 24 June 2026. This does not constitute an endorsement by Statistics Canada of this product. Used under the <a href="https://www.statcan.gc.ca/en/terms-conditions/open-licence">Statistics Canada Open Licence</a>.</p>
+  <p><a href="../">All infographics</a> · <a href="https://github.com/pitherj/Canada-grad-incomes">Data, code and method on GitHub</a></p>
+</div></footer>
 
 <script>
 {

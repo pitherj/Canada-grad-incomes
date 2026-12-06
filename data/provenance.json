@@ -5,11 +5,39 @@
   "access_method": "Full-table CSV zips fetched and unzipped in-browser (user's Mac, Claude built-in browser) via StatCan WDS getFullTableDownloadCSV; rows filtered in-browser with scripts/extract_in_browser.js; extract checksum-verified after transfer.",
   "dollar_units": "2024 constant dollars (UOM in all three tables)",
   "tables": [
-    {"table": "37-10-0281-01", "pid": "37100281", "years_after_graduation": 2, "cohorts": "2010-2022", "zip_url": "https://www150.statcan.gc.ca/n1/tbl/csv/37100281-eng.zip", "zip_bytes": null, "zip_sha256": "e6c43ef25269da2bc78a321a8fc765b815851f075aae873a7b531370c2706c22", "csv_lines": 5859941},
-    {"table": "37-10-0279-01", "pid": "37100279", "years_after_graduation": 5, "cohorts": "2010-2019", "zip_url": "https://www150.statcan.gc.ca/n1/tbl/csv/37100279-eng.zip", "zip_bytes": null, "zip_sha256": "bb2ff33782455cdeab7506cbd86b60caeb4de04257c91c018f03a16d6db190fc", "csv_lines": 4384320},
-    {"table": "37-10-0285-01", "pid": "37100285", "years_after_graduation": 10, "cohorts": "2010-2014", "zip_url": "https://www150.statcan.gc.ca/n1/tbl/csv/37100285-eng.zip", "zip_bytes": 22487068, "zip_sha256": "e6988b3edd87d09ecc3e8b723ac2e90b3622fc232e55432e5ee046a60662b4ca", "csv_lines": 2032034}
+    {
+      "table": "37-10-0281-01",
+      "pid": "37100281",
+      "years_after_graduation": 2,
+      "cohorts": "2010-2022",
+      "zip_url": "https://www150.statcan.gc.ca/n1/tbl/csv/37100281-eng.zip",
+      "zip_bytes": 65199571,
+      "zip_sha256": "e6c43ef25269da2bc78a321a8fc765b815851f075aae873a7b531370c2706c22",
+      "csv_lines": 5859941
+    },
+    {
+      "table": "37-10-0279-01",
+      "pid": "37100279",
+      "years_after_graduation": 5,
+      "cohorts": "2010-2019",
+      "zip_url": "https://www150.statcan.gc.ca/n1/tbl/csv/37100279-eng.zip",
+      "zip_bytes": 48710380,
+      "zip_sha256": "bb2ff33782455cdeab7506cbd86b60caeb4de04257c91c018f03a16d6db190fc",
+      "csv_lines": 4384320
+    },
+    {
+      "table": "37-10-0285-01",
+      "pid": "37100285",
+      "years_after_graduation": 10,
+      "cohorts": "2010-2014",
+      "zip_url": "https://www150.statcan.gc.ca/n1/tbl/csv/37100285-eng.zip",
+      "zip_bytes": 22487068,
+      "zip_sha256": "e6988b3edd87d09ecc3e8b723ac2e90b3622fc232e55432e5ee046a60662b4ca",
+      "csv_lines": 2032034
+    }
   ],
   "extract_file": "elmlp_extract_coded.csv",
   "extract_sha256": "3c3e3ceb9447614a3b883cd8b0a72987a917179848476c9639fc740ecedc7e5e",
-  "extract_rows": 1109
+  "extract_rows": 1109,
+  "verification": "2026-12-06: scripts/01_download_extract.R run on the live StatCan files reproduced the zip checksums above and the extract checksum exactly."
 }
