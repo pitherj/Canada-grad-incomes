@@ -1,0 +1,831 @@
+{
+  "units": "Median employment income, 2024 constant dollars",
+  "grads_2022": 542580,
+  "panel_a": [
+    {
+      "qual": "College diploma",
+      "median": 56200,
+      "n": 108890
+    },
+    {
+      "qual": "Bachelor's",
+      "median": 74700,
+      "n": 157640
+    },
+    {
+      "qual": "Master's",
+      "median": 92800,
+      "n": 46640
+    },
+    {
+      "qual": "Doctorate",
+      "median": 103200,
+      "n": 6190
+    },
+    {
+      "qual": "Professional degree",
+      "median": 124600,
+      "n": 7960
+    }
+  ],
+  "panel_b": [
+    {
+      "qual": "Bachelor's",
+      "years_after": 2,
+      "median": 53300,
+      "n": 134510
+    },
+    {
+      "qual": "Bachelor's",
+      "years_after": 5,
+      "median": 69600,
+      "n": 150820
+    },
+    {
+      "qual": "Bachelor's",
+      "years_after": 10,
+      "median": 86700,
+      "n": 160150
+    },
+    {
+      "qual": "College diploma",
+      "years_after": 2,
+      "median": 44000,
+      "n": 78460
+    },
+    {
+      "qual": "College diploma",
+      "years_after": 5,
+      "median": 54400,
+      "n": 87120
+    },
+    {
+      "qual": "College diploma",
+      "years_after": 10,
+      "median": 65800,
+      "n": 90640
+    },
+    {
+      "qual": "Doctorate",
+      "years_after": 2,
+      "median": 78100,
+      "n": 5690
+    },
+    {
+      "qual": "Doctorate",
+      "years_after": 5,
+      "median": 102100,
+      "n": 5550
+    },
+    {
+      "qual": "Doctorate",
+      "years_after": 10,
+      "median": 124100,
+      "n": 5690
+    },
+    {
+      "qual": "Master's",
+      "years_after": 2,
+      "median": 76600,
+      "n": 37120
+    },
+    {
+      "qual": "Master's",
+      "years_after": 5,
+      "median": 90200,
+      "n": 37890
+    },
+    {
+      "qual": "Master's",
+      "years_after": 10,
+      "median": 104500,
+      "n": 40170
+    },
+    {
+      "qual": "Professional degree",
+      "years_after": 2,
+      "median": 89700,
+      "n": 6690
+    },
+    {
+      "qual": "Professional degree",
+      "years_after": 5,
+      "median": 116100,
+      "n": 7510
+    },
+    {
+      "qual": "Professional degree",
+      "years_after": 10,
+      "median": 145200,
+      "n": 8380
+    }
+  ],
+  "panel_c": [
+    {
+      "field": "Agriculture, natural resources and conservation",
+      "qual": "Bachelor's",
+      "median": 70000,
+      "n": 2850,
+      "status": null
+    },
+    {
+      "field": "Agriculture, natural resources and conservation",
+      "qual": "Doctorate",
+      "median": 90700,
+      "n": 240,
+      "status": null
+    },
+    {
+      "field": "Agriculture, natural resources and conservation",
+      "qual": "Master's",
+      "median": 80900,
+      "n": 1360,
+      "status": null
+    },
+    {
+      "field": "Architecture, engineering, and related trades",
+      "qual": "Bachelor's",
+      "median": 92500,
+      "n": 17010,
+      "status": null
+    },
+    {
+      "field": "Architecture, engineering, and related trades",
+      "qual": "Doctorate",
+      "median": 113300,
+      "n": 1280,
+      "status": null
+    },
+    {
+      "field": "Architecture, engineering, and related trades",
+      "qual": "Master's",
+      "median": 91600,
+      "n": 7950,
+      "status": null
+    },
+    {
+      "field": "Business, management and public administration",
+      "qual": "Bachelor's",
+      "median": 79300,
+      "n": 33590,
+      "status": null
+    },
+    {
+      "field": "Business, management and public administration",
+      "qual": "Doctorate",
+      "median": 134700,
+      "n": 170,
+      "status": null
+    },
+    {
+      "field": "Business, management and public administration",
+      "qual": "Master's",
+      "median": 106300,
+      "n": 12440,
+      "status": null
+    },
+    {
+      "field": "Education",
+      "qual": "Bachelor's",
+      "median": 73900,
+      "n": 12330,
+      "status": null
+    },
+    {
+      "field": "Education",
+      "qual": "Doctorate",
+      "median": 118200,
+      "n": 390,
+      "status": null
+    },
+    {
+      "field": "Education",
+      "qual": "Master's",
+      "median": 97100,
+      "n": 5070,
+      "status": null
+    },
+    {
+      "field": "Health and related fields",
+      "qual": "Bachelor's",
+      "median": 81900,
+      "n": 20320,
+      "status": null
+    },
+    {
+      "field": "Health and related fields",
+      "qual": "Doctorate",
+      "median": 106400,
+      "n": 570,
+      "status": null
+    },
+    {
+      "field": "Health and related fields",
+      "qual": "Master's",
+      "median": 91600,
+      "n": 6260,
+      "status": null
+    },
+    {
+      "field": "Humanities",
+      "qual": "Bachelor's",
+      "median": 59700,
+      "n": 9470,
+      "status": null
+    },
+    {
+      "field": "Humanities",
+      "qual": "Doctorate",
+      "median": 82100,
+      "n": 410,
+      "status": null
+    },
+    {
+      "field": "Humanities",
+      "qual": "Master's",
+      "median": 65800,
+      "n": 1490,
+      "status": null
+    },
+    {
+      "field": "Mathematics, computer and information sciences",
+      "qual": "Bachelor's",
+      "median": 95300,
+      "n": 6790,
+      "status": null
+    },
+    {
+      "field": "Mathematics, computer and information sciences",
+      "qual": "Doctorate",
+      "median": 126200,
+      "n": 360,
+      "status": null
+    },
+    {
+      "field": "Mathematics, computer and information sciences",
+      "qual": "Master's",
+      "median": 102900,
+      "n": 2940,
+      "status": null
+    },
+    {
+      "field": "Other instructional programs",
+      "qual": "Bachelor's",
+      "median": 72400,
+      "n": 1750,
+      "status": null
+    },
+    {
+      "field": "Other instructional programs",
+      "qual": "Doctorate",
+      "median": 95100,
+      "n": 80,
+      "status": null
+    },
+    {
+      "field": "Other instructional programs",
+      "qual": "Master's",
+      "median": 93700,
+      "n": 430,
+      "status": null
+    },
+    {
+      "field": "Personal, protective and transportation services",
+      "qual": "Bachelor's",
+      "median": 75400,
+      "n": 1550,
+      "status": null
+    },
+    {
+      "field": "Personal, protective and transportation services",
+      "qual": "Doctorate",
+      "median": null,
+      "n": 10,
+      "status": "x"
+    },
+    {
+      "field": "Personal, protective and transportation services",
+      "qual": "Master's",
+      "median": 113400,
+      "n": 130,
+      "status": null
+    },
+    {
+      "field": "Physical and life sciences and technologies",
+      "qual": "Bachelor's",
+      "median": 70600,
+      "n": 12190,
+      "status": null
+    },
+    {
+      "field": "Physical and life sciences and technologies",
+      "qual": "Doctorate",
+      "median": 93700,
+      "n": 1370,
+      "status": null
+    },
+    {
+      "field": "Physical and life sciences and technologies",
+      "qual": "Master's",
+      "median": 82000,
+      "n": 2240,
+      "status": null
+    },
+    {
+      "field": "Social and behavioural sciences and law",
+      "qual": "Bachelor's",
+      "median": 65700,
+      "n": 32850,
+      "status": null
+    },
+    {
+      "field": "Social and behavioural sciences and law",
+      "qual": "Doctorate",
+      "median": 101700,
+      "n": 1190,
+      "status": null
+    },
+    {
+      "field": "Social and behavioural sciences and law",
+      "qual": "Master's",
+      "median": 82700,
+      "n": 5420,
+      "status": null
+    },
+    {
+      "field": "Visual and performing arts, and communications technologies",
+      "qual": "Bachelor's",
+      "median": 48200,
+      "n": 6940,
+      "status": null
+    },
+    {
+      "field": "Visual and performing arts, and communications technologies",
+      "qual": "Doctorate",
+      "median": 59100,
+      "n": 120,
+      "status": null
+    },
+    {
+      "field": "Visual and performing arts, and communications technologies",
+      "qual": "Master's",
+      "median": 48900,
+      "n": 910,
+      "status": null
+    }
+  ],
+  "panel_d": [
+    {
+      "qual": "Bachelor's",
+      "gender": "Man",
+      "median": 81000,
+      "n": 63830
+    },
+    {
+      "qual": "Bachelor's",
+      "gender": "Woman",
+      "median": 70800,
+      "n": 93810
+    },
+    {
+      "qual": "College diploma",
+      "gender": "Man",
+      "median": 61800,
+      "n": 51310
+    },
+    {
+      "qual": "College diploma",
+      "gender": "Woman",
+      "median": 52300,
+      "n": 57580
+    },
+    {
+      "qual": "Doctorate",
+      "gender": "Man",
+      "median": 107900,
+      "n": 3180
+    },
+    {
+      "qual": "Doctorate",
+      "gender": "Woman",
+      "median": 97600,
+      "n": 3010
+    },
+    {
+      "qual": "Master's",
+      "gender": "Man",
+      "median": 100100,
+      "n": 20100
+    },
+    {
+      "qual": "Master's",
+      "gender": "Woman",
+      "median": 87600,
+      "n": 26540
+    },
+    {
+      "qual": "Professional degree",
+      "gender": "Man",
+      "median": 133600,
+      "n": 3230
+    },
+    {
+      "qual": "Professional degree",
+      "gender": "Woman",
+      "median": 120300,
+      "n": 4730
+    }
+  ],
+  "panel_e": [
+    {
+      "qual": "Bachelor's",
+      "cohort": 2010,
+      "median": 55200,
+      "n": 109440
+    },
+    {
+      "qual": "Bachelor's",
+      "cohort": 2011,
+      "median": 55100,
+      "n": 114090
+    },
+    {
+      "qual": "Bachelor's",
+      "cohort": 2012,
+      "median": 54400,
+      "n": 116950
+    },
+    {
+      "qual": "Bachelor's",
+      "cohort": 2013,
+      "median": 54600,
+      "n": 123110
+    },
+    {
+      "qual": "Bachelor's",
+      "cohort": 2014,
+      "median": 53300,
+      "n": 134510
+    },
+    {
+      "qual": "Bachelor's",
+      "cohort": 2015,
+      "median": 53800,
+      "n": 136220
+    },
+    {
+      "qual": "Bachelor's",
+      "cohort": 2016,
+      "median": 55600,
+      "n": 136300
+    },
+    {
+      "qual": "Bachelor's",
+      "cohort": 2017,
+      "median": 57500,
+      "n": 139750
+    },
+    {
+      "qual": "Bachelor's",
+      "cohort": 2018,
+      "median": 58800,
+      "n": 138960
+    },
+    {
+      "qual": "Bachelor's",
+      "cohort": 2019,
+      "median": 60400,
+      "n": 140310
+    },
+    {
+      "qual": "Bachelor's",
+      "cohort": 2020,
+      "median": 60000,
+      "n": 143010
+    },
+    {
+      "qual": "Bachelor's",
+      "cohort": 2021,
+      "median": 60800,
+      "n": 151650
+    },
+    {
+      "qual": "Bachelor's",
+      "cohort": 2022,
+      "median": 61600,
+      "n": 148330
+    },
+    {
+      "qual": "College diploma",
+      "cohort": 2010,
+      "median": 49400,
+      "n": 26850
+    },
+    {
+      "qual": "College diploma",
+      "cohort": 2011,
+      "median": 50000,
+      "n": 30030
+    },
+    {
+      "qual": "College diploma",
+      "cohort": 2012,
+      "median": 50500,
+      "n": 30960
+    },
+    {
+      "qual": "College diploma",
+      "cohort": 2013,
+      "median": 49200,
+      "n": 31680
+    },
+    {
+      "qual": "College diploma",
+      "cohort": 2014,
+      "median": 44000,
+      "n": 78460
+    },
+    {
+      "qual": "College diploma",
+      "cohort": 2015,
+      "median": 44400,
+      "n": 81610
+    },
+    {
+      "qual": "College diploma",
+      "cohort": 2016,
+      "median": 45700,
+      "n": 87410
+    },
+    {
+      "qual": "College diploma",
+      "cohort": 2017,
+      "median": 47000,
+      "n": 88370
+    },
+    {
+      "qual": "College diploma",
+      "cohort": 2018,
+      "median": 45400,
+      "n": 92080
+    },
+    {
+      "qual": "College diploma",
+      "cohort": 2019,
+      "median": 46700,
+      "n": 101970
+    },
+    {
+      "qual": "College diploma",
+      "cohort": 2020,
+      "median": 46600,
+      "n": 103720
+    },
+    {
+      "qual": "College diploma",
+      "cohort": 2021,
+      "median": 47300,
+      "n": 110430
+    },
+    {
+      "qual": "College diploma",
+      "cohort": 2022,
+      "median": 48900,
+      "n": 94860
+    },
+    {
+      "qual": "Doctorate",
+      "cohort": 2010,
+      "median": 81500,
+      "n": 4510
+    },
+    {
+      "qual": "Doctorate",
+      "cohort": 2011,
+      "median": 81400,
+      "n": 4650
+    },
+    {
+      "qual": "Doctorate",
+      "cohort": 2012,
+      "median": 78400,
+      "n": 4810
+    },
+    {
+      "qual": "Doctorate",
+      "cohort": 2013,
+      "median": 79200,
+      "n": 5390
+    },
+    {
+      "qual": "Doctorate",
+      "cohort": 2014,
+      "median": 78100,
+      "n": 5690
+    },
+    {
+      "qual": "Doctorate",
+      "cohort": 2015,
+      "median": 76600,
+      "n": 5980
+    },
+    {
+      "qual": "Doctorate",
+      "cohort": 2016,
+      "median": 78800,
+      "n": 6280
+    },
+    {
+      "qual": "Doctorate",
+      "cohort": 2017,
+      "median": 82600,
+      "n": 6310
+    },
+    {
+      "qual": "Doctorate",
+      "cohort": 2018,
+      "median": 82900,
+      "n": 6250
+    },
+    {
+      "qual": "Doctorate",
+      "cohort": 2019,
+      "median": 83000,
+      "n": 6390
+    },
+    {
+      "qual": "Doctorate",
+      "cohort": 2020,
+      "median": 84400,
+      "n": 6130
+    },
+    {
+      "qual": "Doctorate",
+      "cohort": 2021,
+      "median": 84200,
+      "n": 6620
+    },
+    {
+      "qual": "Doctorate",
+      "cohort": 2022,
+      "median": 89000,
+      "n": 6620
+    },
+    {
+      "qual": "Master's",
+      "cohort": 2010,
+      "median": 80700,
+      "n": 29030
+    },
+    {
+      "qual": "Master's",
+      "cohort": 2011,
+      "median": 80800,
+      "n": 30710
+    },
+    {
+      "qual": "Master's",
+      "cohort": 2012,
+      "median": 79600,
+      "n": 32420
+    },
+    {
+      "qual": "Master's",
+      "cohort": 2013,
+      "median": 77700,
+      "n": 34980
+    },
+    {
+      "qual": "Master's",
+      "cohort": 2014,
+      "median": 76600,
+      "n": 37120
+    },
+    {
+      "qual": "Master's",
+      "cohort": 2015,
+      "median": 76300,
+      "n": 38640
+    },
+    {
+      "qual": "Master's",
+      "cohort": 2016,
+      "median": 76100,
+      "n": 40940
+    },
+    {
+      "qual": "Master's",
+      "cohort": 2017,
+      "median": 77300,
+      "n": 41790
+    },
+    {
+      "qual": "Master's",
+      "cohort": 2018,
+      "median": 77800,
+      "n": 44140
+    },
+    {
+      "qual": "Master's",
+      "cohort": 2019,
+      "median": 78800,
+      "n": 46390
+    },
+    {
+      "qual": "Master's",
+      "cohort": 2020,
+      "median": 78000,
+      "n": 46880
+    },
+    {
+      "qual": "Master's",
+      "cohort": 2021,
+      "median": 79400,
+      "n": 51700
+    },
+    {
+      "qual": "Master's",
+      "cohort": 2022,
+      "median": 81000,
+      "n": 49920
+    },
+    {
+      "qual": "Professional degree",
+      "cohort": 2010,
+      "median": 90900,
+      "n": 6230
+    },
+    {
+      "qual": "Professional degree",
+      "cohort": 2011,
+      "median": 92600,
+      "n": 6260
+    },
+    {
+      "qual": "Professional degree",
+      "cohort": 2012,
+      "median": 91400,
+      "n": 6300
+    },
+    {
+      "qual": "Professional degree",
+      "cohort": 2013,
+      "median": 93100,
+      "n": 6320
+    },
+    {
+      "qual": "Professional degree",
+      "cohort": 2014,
+      "median": 89700,
+      "n": 6690
+    },
+    {
+      "qual": "Professional degree",
+      "cohort": 2015,
+      "median": 91200,
+      "n": 6870
+    },
+    {
+      "qual": "Professional degree",
+      "cohort": 2016,
+      "median": 92300,
+      "n": 7010
+    },
+    {
+      "qual": "Professional degree",
+      "cohort": 2017,
+      "median": 93500,
+      "n": 7150
+    },
+    {
+      "qual": "Professional degree",
+      "cohort": 2018,
+      "median": 94800,
+      "n": 6860
+    },
+    {
+      "qual": "Professional degree",
+      "cohort": 2019,
+      "median": 96700,
+      "n": 6890
+    },
+    {
+      "qual": "Professional degree",
+      "cohort": 2020,
+      "median": 94400,
+      "n": 6890
+    },
+    {
+      "qual": "Professional degree",
+      "cohort": 2021,
+      "median": 94400,
+      "n": 6960
+    },
+    {
+      "qual": "Professional degree",
+      "cohort": 2022,
+      "median": 95500,
+      "n": 7030
+    }
+  ]
+}

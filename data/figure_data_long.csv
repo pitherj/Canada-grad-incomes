@@ -1,0 +1,132 @@
+panel,qual,median,n,years_after,field,status,gender,cohort
+"A: 5 yrs after, 2019 class",College diploma,56200,108890,,,,,
+"A: 5 yrs after, 2019 class",Bachelor's,74700,157640,,,,,
+"A: 5 yrs after, 2019 class",Master's,92800,46640,,,,,
+"A: 5 yrs after, 2019 class",Doctorate,103200,6190,,,,,
+"A: 5 yrs after, 2019 class",Professional degree,124600,7960,,,,,
+B: 2014 class at 2/5/10 yrs,Bachelor's,53300,134510,2,,,,
+B: 2014 class at 2/5/10 yrs,Bachelor's,69600,150820,5,,,,
+B: 2014 class at 2/5/10 yrs,Bachelor's,86700,160150,10,,,,
+B: 2014 class at 2/5/10 yrs,College diploma,44000,78460,2,,,,
+B: 2014 class at 2/5/10 yrs,College diploma,54400,87120,5,,,,
+B: 2014 class at 2/5/10 yrs,College diploma,65800,90640,10,,,,
+B: 2014 class at 2/5/10 yrs,Doctorate,78100,5690,2,,,,
+B: 2014 class at 2/5/10 yrs,Doctorate,102100,5550,5,,,,
+B: 2014 class at 2/5/10 yrs,Doctorate,124100,5690,10,,,,
+B: 2014 class at 2/5/10 yrs,Master's,76600,37120,2,,,,
+B: 2014 class at 2/5/10 yrs,Master's,90200,37890,5,,,,
+B: 2014 class at 2/5/10 yrs,Master's,104500,40170,10,,,,
+B: 2014 class at 2/5/10 yrs,Professional degree,89700,6690,2,,,,
+B: 2014 class at 2/5/10 yrs,Professional degree,116100,7510,5,,,,
+B: 2014 class at 2/5/10 yrs,Professional degree,145200,8380,10,,,,
+"C: field x level, 5 yrs after, 2019 class",Bachelor's,70000,2850,,"Agriculture, natural resources and conservation",,,
+"C: field x level, 5 yrs after, 2019 class",Doctorate,90700,240,,"Agriculture, natural resources and conservation",,,
+"C: field x level, 5 yrs after, 2019 class",Master's,80900,1360,,"Agriculture, natural resources and conservation",,,
+"C: field x level, 5 yrs after, 2019 class",Bachelor's,92500,17010,,"Architecture, engineering, and related trades",,,
+"C: field x level, 5 yrs after, 2019 class",Doctorate,113300,1280,,"Architecture, engineering, and related trades",,,
+"C: field x level, 5 yrs after, 2019 class",Master's,91600,7950,,"Architecture, engineering, and related trades",,,
+"C: field x level, 5 yrs after, 2019 class",Bachelor's,79300,33590,,"Business, management and public administration",,,
+"C: field x level, 5 yrs after, 2019 class",Doctorate,134700,170,,"Business, management and public administration",,,
+"C: field x level, 5 yrs after, 2019 class",Master's,106300,12440,,"Business, management and public administration",,,
+"C: field x level, 5 yrs after, 2019 class",Bachelor's,73900,12330,,Education,,,
+"C: field x level, 5 yrs after, 2019 class",Doctorate,118200,390,,Education,,,
+"C: field x level, 5 yrs after, 2019 class",Master's,97100,5070,,Education,,,
+"C: field x level, 5 yrs after, 2019 class",Bachelor's,81900,20320,,Health and related fields,,,
+"C: field x level, 5 yrs after, 2019 class",Doctorate,106400,570,,Health and related fields,,,
+"C: field x level, 5 yrs after, 2019 class",Master's,91600,6260,,Health and related fields,,,
+"C: field x level, 5 yrs after, 2019 class",Bachelor's,59700,9470,,Humanities,,,
+"C: field x level, 5 yrs after, 2019 class",Doctorate,82100,410,,Humanities,,,
+"C: field x level, 5 yrs after, 2019 class",Master's,65800,1490,,Humanities,,,
+"C: field x level, 5 yrs after, 2019 class",Bachelor's,95300,6790,,"Mathematics, computer and information sciences",,,
+"C: field x level, 5 yrs after, 2019 class",Doctorate,126200,360,,"Mathematics, computer and information sciences",,,
+"C: field x level, 5 yrs after, 2019 class",Master's,102900,2940,,"Mathematics, computer and information sciences",,,
+"C: field x level, 5 yrs after, 2019 class",Bachelor's,72400,1750,,Other instructional programs,,,
+"C: field x level, 5 yrs after, 2019 class",Doctorate,95100,80,,Other instructional programs,,,
+"C: field x level, 5 yrs after, 2019 class",Master's,93700,430,,Other instructional programs,,,
+"C: field x level, 5 yrs after, 2019 class",Bachelor's,75400,1550,,"Personal, protective and transportation services",,,
+"C: field x level, 5 yrs after, 2019 class",Doctorate,,10,,"Personal, protective and transportation services",x,,
+"C: field x level, 5 yrs after, 2019 class",Master's,113400,130,,"Personal, protective and transportation services",,,
+"C: field x level, 5 yrs after, 2019 class",Bachelor's,70600,12190,,Physical and life sciences and technologies,,,
+"C: field x level, 5 yrs after, 2019 class",Doctorate,93700,1370,,Physical and life sciences and technologies,,,
+"C: field x level, 5 yrs after, 2019 class",Master's,82000,2240,,Physical and life sciences and technologies,,,
+"C: field x level, 5 yrs after, 2019 class",Bachelor's,65700,32850,,Social and behavioural sciences and law,,,
+"C: field x level, 5 yrs after, 2019 class",Doctorate,101700,1190,,Social and behavioural sciences and law,,,
+"C: field x level, 5 yrs after, 2019 class",Master's,82700,5420,,Social and behavioural sciences and law,,,
+"C: field x level, 5 yrs after, 2019 class",Bachelor's,48200,6940,,"Visual and performing arts, and communications technologies",,,
+"C: field x level, 5 yrs after, 2019 class",Doctorate,59100,120,,"Visual and performing arts, and communications technologies",,,
+"C: field x level, 5 yrs after, 2019 class",Master's,48900,910,,"Visual and performing arts, and communications technologies",,,
+"D: by gender, 5 yrs after, 2019 class",Bachelor's,81000,63830,,,,Man,
+"D: by gender, 5 yrs after, 2019 class",Bachelor's,70800,93810,,,,Woman,
+"D: by gender, 5 yrs after, 2019 class",College diploma,61800,51310,,,,Man,
+"D: by gender, 5 yrs after, 2019 class",College diploma,52300,57580,,,,Woman,
+"D: by gender, 5 yrs after, 2019 class",Doctorate,107900,3180,,,,Man,
+"D: by gender, 5 yrs after, 2019 class",Doctorate,97600,3010,,,,Woman,
+"D: by gender, 5 yrs after, 2019 class",Master's,100100,20100,,,,Man,
+"D: by gender, 5 yrs after, 2019 class",Master's,87600,26540,,,,Woman,
+"D: by gender, 5 yrs after, 2019 class",Professional degree,133600,3230,,,,Man,
+"D: by gender, 5 yrs after, 2019 class",Professional degree,120300,4730,,,,Woman,
+"E: 2 yrs after, cohorts 2010-2022",Bachelor's,55200,109440,,,,,2010
+"E: 2 yrs after, cohorts 2010-2022",Bachelor's,55100,114090,,,,,2011
+"E: 2 yrs after, cohorts 2010-2022",Bachelor's,54400,116950,,,,,2012
+"E: 2 yrs after, cohorts 2010-2022",Bachelor's,54600,123110,,,,,2013
+"E: 2 yrs after, cohorts 2010-2022",Bachelor's,53300,134510,,,,,2014
+"E: 2 yrs after, cohorts 2010-2022",Bachelor's,53800,136220,,,,,2015
+"E: 2 yrs after, cohorts 2010-2022",Bachelor's,55600,136300,,,,,2016
+"E: 2 yrs after, cohorts 2010-2022",Bachelor's,57500,139750,,,,,2017
+"E: 2 yrs after, cohorts 2010-2022",Bachelor's,58800,138960,,,,,2018
+"E: 2 yrs after, cohorts 2010-2022",Bachelor's,60400,140310,,,,,2019
+"E: 2 yrs after, cohorts 2010-2022",Bachelor's,60000,143010,,,,,2020
+"E: 2 yrs after, cohorts 2010-2022",Bachelor's,60800,151650,,,,,2021
+"E: 2 yrs after, cohorts 2010-2022",Bachelor's,61600,148330,,,,,2022
+"E: 2 yrs after, cohorts 2010-2022",College diploma,49400,26850,,,,,2010
+"E: 2 yrs after, cohorts 2010-2022",College diploma,50000,30030,,,,,2011
+"E: 2 yrs after, cohorts 2010-2022",College diploma,50500,30960,,,,,2012
+"E: 2 yrs after, cohorts 2010-2022",College diploma,49200,31680,,,,,2013
+"E: 2 yrs after, cohorts 2010-2022",College diploma,44000,78460,,,,,2014
+"E: 2 yrs after, cohorts 2010-2022",College diploma,44400,81610,,,,,2015
+"E: 2 yrs after, cohorts 2010-2022",College diploma,45700,87410,,,,,2016
+"E: 2 yrs after, cohorts 2010-2022",College diploma,47000,88370,,,,,2017
+"E: 2 yrs after, cohorts 2010-2022",College diploma,45400,92080,,,,,2018
+"E: 2 yrs after, cohorts 2010-2022",College diploma,46700,101970,,,,,2019
+"E: 2 yrs after, cohorts 2010-2022",College diploma,46600,103720,,,,,2020
+"E: 2 yrs after, cohorts 2010-2022",College diploma,47300,110430,,,,,2021
+"E: 2 yrs after, cohorts 2010-2022",College diploma,48900,94860,,,,,2022
+"E: 2 yrs after, cohorts 2010-2022",Doctorate,81500,4510,,,,,2010
+"E: 2 yrs after, cohorts 2010-2022",Doctorate,81400,4650,,,,,2011
+"E: 2 yrs after, cohorts 2010-2022",Doctorate,78400,4810,,,,,2012
+"E: 2 yrs after, cohorts 2010-2022",Doctorate,79200,5390,,,,,2013
+"E: 2 yrs after, cohorts 2010-2022",Doctorate,78100,5690,,,,,2014
+"E: 2 yrs after, cohorts 2010-2022",Doctorate,76600,5980,,,,,2015
+"E: 2 yrs after, cohorts 2010-2022",Doctorate,78800,6280,,,,,2016
+"E: 2 yrs after, cohorts 2010-2022",Doctorate,82600,6310,,,,,2017
+"E: 2 yrs after, cohorts 2010-2022",Doctorate,82900,6250,,,,,2018
+"E: 2 yrs after, cohorts 2010-2022",Doctorate,83000,6390,,,,,2019
+"E: 2 yrs after, cohorts 2010-2022",Doctorate,84400,6130,,,,,2020
+"E: 2 yrs after, cohorts 2010-2022",Doctorate,84200,6620,,,,,2021
+"E: 2 yrs after, cohorts 2010-2022",Doctorate,89000,6620,,,,,2022
+"E: 2 yrs after, cohorts 2010-2022",Master's,80700,29030,,,,,2010
+"E: 2 yrs after, cohorts 2010-2022",Master's,80800,30710,,,,,2011
+"E: 2 yrs after, cohorts 2010-2022",Master's,79600,32420,,,,,2012
+"E: 2 yrs after, cohorts 2010-2022",Master's,77700,34980,,,,,2013
+"E: 2 yrs after, cohorts 2010-2022",Master's,76600,37120,,,,,2014
+"E: 2 yrs after, cohorts 2010-2022",Master's,76300,38640,,,,,2015
+"E: 2 yrs after, cohorts 2010-2022",Master's,76100,40940,,,,,2016
+"E: 2 yrs after, cohorts 2010-2022",Master's,77300,41790,,,,,2017
+"E: 2 yrs after, cohorts 2010-2022",Master's,77800,44140,,,,,2018
+"E: 2 yrs after, cohorts 2010-2022",Master's,78800,46390,,,,,2019
+"E: 2 yrs after, cohorts 2010-2022",Master's,78000,46880,,,,,2020
+"E: 2 yrs after, cohorts 2010-2022",Master's,79400,51700,,,,,2021
+"E: 2 yrs after, cohorts 2010-2022",Master's,81000,49920,,,,,2022
+"E: 2 yrs after, cohorts 2010-2022",Professional degree,90900,6230,,,,,2010
+"E: 2 yrs after, cohorts 2010-2022",Professional degree,92600,6260,,,,,2011
+"E: 2 yrs after, cohorts 2010-2022",Professional degree,91400,6300,,,,,2012
+"E: 2 yrs after, cohorts 2010-2022",Professional degree,93100,6320,,,,,2013
+"E: 2 yrs after, cohorts 2010-2022",Professional degree,89700,6690,,,,,2014
+"E: 2 yrs after, cohorts 2010-2022",Professional degree,91200,6870,,,,,2015
+"E: 2 yrs after, cohorts 2010-2022",Professional degree,92300,7010,,,,,2016
+"E: 2 yrs after, cohorts 2010-2022",Professional degree,93500,7150,,,,,2017
+"E: 2 yrs after, cohorts 2010-2022",Professional degree,94800,6860,,,,,2018
+"E: 2 yrs after, cohorts 2010-2022",Professional degree,96700,6890,,,,,2019
+"E: 2 yrs after, cohorts 2010-2022",Professional degree,94400,6890,,,,,2020
+"E: 2 yrs after, cohorts 2010-2022",Professional degree,94400,6960,,,,,2021
+"E: 2 yrs after, cohorts 2010-2022",Professional degree,95500,7030,,,,,2022

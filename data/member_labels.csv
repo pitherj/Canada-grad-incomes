@@ -1,0 +1,27 @@
+dim,dim_name,member_id,parent_id,label
+2,Educational qualification,1,,"Total, educational qualification"
+2,Educational qualification,4,1,"Career, technical or professional training diploma"
+2,Educational qualification,7,1,Undergraduate degree
+2,Educational qualification,9,1,Professional degree
+2,Educational qualification,11,1,Master's degree
+2,Educational qualification,12,1,Doctoral degree
+3,Field of study,1,,"Total, field of study"
+3,Field of study,2,1,Education
+3,Field of study,4,1,"Visual and performing arts, and communications technologies"
+3,Field of study,7,1,Humanities
+3,Field of study,16,1,Social and behavioural sciences and law
+3,Field of study,24,1,"Business, management and public administration"
+3,Field of study,28,1,Physical and life sciences and technologies
+3,Field of study,34,1,"Mathematics, computer and information sciences"
+3,Field of study,39,1,"Architecture, engineering, and related trades"
+3,Field of study,47,1,"Agriculture, natural resources and conservation"
+3,Field of study,50,1,Health and related fields
+3,Field of study,56,1,"Personal, protective and transportation services"
+3,Field of study,62,1,Other instructional programs
+4,Gender,1,,"Total, gender"
+4,Gender,2,1,Man
+4,Gender,3,1,Woman
+7,Characteristics after graduation,1,,All graduates
+7,Characteristics after graduation,4,1,Graduates reporting employment income
+8,Graduate statistics,1,,Number of graduates
+8,Graduate statistics,2,,Median employment income
