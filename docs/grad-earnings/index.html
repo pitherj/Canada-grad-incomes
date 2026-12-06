@@ -7,17 +7,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE: a statistics-office audit report; calm, exact, every number sourced.
-   IDEA: a printed fact sheet that walks up the credential ladder.
-   PICTURE: one slope chart, the 2014 class followed 2, 5 and 10 years out.
+/* VOICE: a statistics-office data sheet; calm, exact, every number sourced, no interpretation.
+   IDEA: a printed fact sheet of tables turned into charts.
+   PICTURE: one line chart, the 2014 class followed 2, 5 and 10 years out.
+   COLOUR: Okabe-Ito colour-blind-safe palette; every series also has its own marker shape and a direct or legend label.
    COLOUR and TYPE: white, ink #101418, slate, one yellow slab behind the key figure; Manrope.
    LAYOUT: finding + chart first, then four supporting charts, caveats, sources, data table. */
 :root{color-scheme:light dark;
   --bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef0f2);--mute:light-dark(#5b6670,#9aa4ad);
   --line:light-dark(#e3e7eb,#2a3138);--plane:light-dark(#f5f7f9,#161b21);--slab:light-dark(#ffd84a,#ffd84a);--slabink:#101418;
-  --c-col:light-dark(#f2a600,#d28e05);--c-bach:light-dark(#257de0,#338ced);--c-mast:light-dark(#f47230,#e76624);
-  --c-doc:light-dark(#00b894,#00a888);--c-prof:light-dark(#ee7fac,#e24d8b);
-  --c-man:light-dark(#6a4ce2,#9887ef);--c-wom:light-dark(#008a17,#0aac23)}
+  /* Okabe-Ito colour-blind-safe palette (dark-mode steps adjusted for contrast on the dark ground) */
+  --c-col:light-dark(#e69f00,#d48c00);--c-bach:light-dark(#0072b2,#2b8fd1);--c-mast:#d55e00;
+  --c-doc:#009e73;--c-prof:#cc79a7;
+  --c-wom:light-dark(#56b4e9,#3fa0d8);--c-man:#d55e00}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
@@ -36,16 +38,13 @@ p{margin:0 0 12px;max-width:68ch}
 .fig{position:relative;min-height:360px}.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
 .legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin:8px 0 10px}
-.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
-.legend i.h{background:transparent!important;border:2px solid var(--mute)}
 .rows{display:grid;gap:10px;margin-top:10px}
 .row{display:grid;grid-template-columns:9.5em minmax(0,1fr) 5.5em;gap:10px;align-items:center;font-size:14px}
 .bar{height:18px;background:var(--plane);border-radius:0 4px 4px 0;position:relative}
 .bar>div{height:100%;border-radius:0 4px 4px 0}
 .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .track{position:relative;height:22px;border-bottom:1px solid var(--line)}
-.dot{position:absolute;top:50%;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;box-shadow:0 0 0 2px var(--bg)}
-.dot.small{background:var(--bg)!important;border:2px solid currentColor}
+.dot{position:absolute;top:50%;margin:-9px 0 0 -9px;overflow:visible}
 .link{position:absolute;top:50%;height:2px;margin-top:-1px;background:var(--line)}
 .frow{display:grid;gap:2px;font-size:14px}
 .axis{position:relative;height:18px;font-size:12px;color:var(--mute);margin-left:0}
@@ -71,14 +70,14 @@ code{overflow-wrap:anywhere;font-size:13px}
 
 <section class="band"><div class="wrap hero">
   <div>
-    <h1>In Canada, each step up the credential ladder came with higher earnings, and the gaps grew over the first decade</h1>
-    <p>Statistics Canada links graduation records to tax files to see what graduates earn after they finish. This sheet uses only the national figures from its 24 June 2026 release, covering graduating classes from 2010 to 2022.</p>
-    <div class="kpi"><b id="k-doc"></b><span>median employment income of doctoral graduates of 2019, five years after graduating (bachelor's: <span id="k-bach"></span>)</span></div>
+    <h1>Employment income of Canadian college and university graduates</h1>
+    <p>By credential, field of study and gender, for graduating classes 2010 to 2022. Statistics Canada links graduation records to tax files. This sheet uses only the national figures from its 24 June 2026 release.</p>
+    <div class="kpi"><b id="k-n"></b><span>graduates in the class of 2022 (Canada, all credentials and fields). Table 37-10-0281-01.</span></div>
     <p class="sub">All dollar figures are medians (the middle earner), in 2024 dollars so that years can be compared after inflation.</p>
   </div>
   <div>
-    <h2 id="b-title">Following the class of 2014</h2>
-    <p class="sub">Median employment income of the same graduating class measured 2, 5 and 10 years after graduation</p>
+    <h2 id="b-title">Median employment income, class of 2014, at 2, 5 and 10 years after graduation</h2>
+    <p class="sub">2024 dollars</p>
     <div class="legend" id="b-leg"></div>
     <div class="fig" id="fig-b"><svg></svg></div>
     <p class="src">Tables 37-10-0281-01 (2 years), 37-10-0279-01 (5 years) and 37-10-0285-01 (10 years); 2014 cohort, Canada, all fields, all genders.</p>
@@ -87,46 +86,44 @@ code{overflow-wrap:anywhere;font-size:13px}
 
 <section class="band"><div class="wrap grid2">
   <div id="sec-a">
-    <h2>Five years out, every level earns more than the one before</h2>
-    <p class="sub">Median employment income five years after graduation, class of 2019</p>
+    <h2>Median employment income by credential, 5 years after graduation</h2>
+    <p class="sub">Class of 2019, 2024 dollars</p>
     <div class="rows" id="rows-a"></div>
     <p class="src">Table 37-10-0279-01; 2019 cohort, measured in 2024 tax data. Canada, all fields.</p>
   </div>
   <div id="sec-e">
-    <h2>Early-career earnings for recent classes</h2>
-    <p class="sub">Median employment income two years after graduation, by graduating class (2024 dollars)</p>
+    <h2>Median employment income by graduating class, 2 years after graduation</h2>
+    <p class="sub">Classes of 2010 to 2022, 2024 dollars</p>
     <div class="legend" id="e-leg"></div>
     <div class="fig" id="fig-e" style="min-height:320px"><svg></svg></div>
-    <p id="e-text" class="sub"></p>
     <p class="src">Table 37-10-0281-01; cohorts 2010 to 2022. College figures before 2014 exclude Ontario colleges (see notes).</p>
   </div>
 </div></section>
 
 <section class="band"><div class="wrap">
   <div id="sec-c">
-    <h2>Within each level, field of study changes earnings a lot</h2>
-    <p class="sub">Median employment income five years after graduation, class of 2019, by broad field of study</p>
+    <h2>Median employment income by field of study and credential, 5 years after graduation</h2>
+    <p class="sub">Class of 2019, 2024 dollars</p>
     <div class="legend" id="c-leg"></div>
     <div class="rows" id="rows-c"></div>
     <div class="axis" id="axis-c"></div>
-    <p class="src">Table 37-10-0279-01; 2019 cohort, Canada, all genders. Fields are Statistics Canada's "alternative primary groupings". Hollow dots: fewer than 300 graduates behind the median, so treat them with caution. A missing dot was suppressed by Statistics Canada for confidentiality.</p>
+    <p class="src">Table 37-10-0279-01; 2019 cohort, Canada, all genders. Fields are Statistics Canada's "alternative primary groupings". Hollow markers: fewer than 300 graduates behind the median, so treat them with caution. A missing marker was suppressed by Statistics Canada for confidentiality.</p>
   </div>
 </div></section>
 
 <section class="band"><div class="wrap grid2">
   <div id="sec-d">
-    <h2>Women earn less than men at every level</h2>
-    <p class="sub">Median employment income five years after graduation, class of 2019</p>
-    <div class="legend"><span><i style="background:var(--c-wom)"></i>Women</span><span><i style="background:var(--c-man)"></i>Men</span></div>
+    <h2>Median employment income by gender and credential, 5 years after graduation</h2>
+    <p class="sub">Class of 2019, 2024 dollars</p>
+    <div class="legend" id="d-leg"></div>
     <div class="rows" id="rows-d"></div>
     <div class="axis" id="axis-d"></div>
-    <p class="src">Table 37-10-0279-01; 2019 cohort, Canada, all fields. These are raw differences. They do not account for field of study, hours worked or occupation.</p>
+    <p class="src">Table 37-10-0279-01; 2019 cohort, Canada, all fields. Medians are not adjusted for field of study, hours worked or occupation.</p>
   </div>
   <div class="note" id="sec-cost">
-    <h2>What these tables cannot tell you</h2>
+    <h2>What is measured</h2>
     <ul>
-      <li><b>The cost of extra years in school.</b> The clock starts at graduation for every group. A doctoral graduate's "five years after" usually comes several years later in life than a bachelor's graduate's, and the earnings given up while studying are not in these tables. So the gaps shown here are not a return on investment.</li>
-      <li><b>Cause and effect.</b> People who complete graduate degrees differ in many ways from those who do not. The gaps describe groups; they do not show what a degree would do for a given person.</li>
+      <li><b>Time since graduation.</b> Each group is measured a set number of years after graduating, whatever the age at graduation. Earnings during study are not included.</li>
       <li><b>Who is counted.</b> Medians cover graduates who filed taxes and reported employment income, and who were not full-time students in that year. People with no earnings are left out of the median.</li>
       <li><b>Later study.</b> Income after graduation can include the effect of further degrees earned since.</li>
       <li><b>Professional degree</b> means law, medicine, dentistry, veterinary medicine, optometry and pharmacy degrees.</li>
@@ -996,14 +993,31 @@ const D = {
     }
   ]
 };
-const COL = {"College diploma":"--c-col","Bachelor's":"--c-bach","Master's":"--c-mast","Doctorate":"--c-doc","Professional degree":"--c-prof"};
+/* Each series has a colour (Okabe-Ito) AND its own marker shape, so colour is never the only cue. */
+const SH = {"College diploma":["diamond","--c-col"],"Bachelor's":["circle","--c-bach"],"Master's":["square","--c-mast"],
+  "Doctorate":["triangle","--c-doc"],"Professional degree":["plus","--c-prof"],"Woman":["circle","--c-wom"],"Man":["square","--c-man"]};
 const ORDER = ["College diploma","Bachelor's","Master's","Doctorate","Professional degree"];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $ = s => document.querySelector(s);
 const fmt = v => v == null ? "suppressed" : "$" + Math.round(v).toLocaleString("en-CA");
 const fk = v => "$" + (v/1000).toFixed(v % 1000 ? 1 : 0) + "k";
 const nfmt = v => v == null ? "" : Math.round(v).toLocaleString("en-CA");
-const cv = k => `var(${COL[k]})`;
+const cv = k => `var(${SH[k][1]})`;
+
+/* marker drawn as SVG markup centred on (x, y); hollow = fewer than 300 graduates */
+function mk(k, x, y, r, hollow){
+  const c = cv(k), s = `fill="${hollow ? "var(--bg)" : c}" stroke="${hollow ? c : "var(--bg)"}" stroke-width="2"`, P = a => a.map(q => q.join(",")).join(" ");
+  switch (SH[k][0]) {
+    case "circle":   return `<circle cx="${x}" cy="${y}" r="${r}" ${s}/>`;
+    case "square":   return `<rect x="${x - r}" y="${y - r}" width="${2 * r}" height="${2 * r}" ${s}/>`;
+    case "triangle": return `<polygon points="${P([[x, y - r * 1.25], [x + r * 1.15, y + r * 0.9], [x - r * 1.15, y + r * 0.9]])}" ${s}/>`;
+    case "diamond":  return `<polygon points="${P([[x, y - r * 1.3], [x + r * 1.3, y], [x, y + r * 1.3], [x - r * 1.3, y]])}" ${s}/>`;
+    default: { const a = r * 1.3, b = r * 0.45;  /* plus sign */
+      return `<polygon points="${P([[x-b,y-a],[x+b,y-a],[x+b,y-b],[x+a,y-b],[x+a,y+b],[x+b,y+b],[x+b,y+a],[x-b,y+a],[x-b,y+b],[x-a,y+b],[x-a,y-b],[x-b,y-b]])}" ${s}/>`; }
+  }
+}
+const icon = (k, hollow) => `<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="vertical-align:-3px;margin-right:5px">${mk(k, 8, 8, 4.5, hollow)}</svg>`;
+const legend = (el, keys, names) => { el.innerHTML = keys.map(k => `<span>${icon(k)}${esc(names ? names[k] : k)}</span>`).join(""); };
 
 /* tooltip shared by all charts */
 const tip = $("#tip");
@@ -1017,18 +1031,14 @@ document.addEventListener("pointerover", e => { const t = e.target.closest("[dat
 document.addEventListener("pointermove", e => { const t = e.target.closest("[data-tip]"); if (t) showTip(e, t.dataset.tip); else hideTip(); });
 document.addEventListener("pointerleave", hideTip);
 
-const legend = (el, keys) => { el.innerHTML = keys.map(k => `<span><i style="background:${cv(k)}"></i>${esc(k)}</span>`).join(""); };
+/* headline figure: number of graduates in the class of 2022 */
+$("#k-n").textContent = nfmt(D.grads_2022);
 
-/* headline figure */
-const A = D.panel_a;
-$("#k-doc").textContent = fmt(A.find(d => d.qual === "Doctorate").median);
-$("#k-bach").textContent = fmt(A.find(d => d.qual === "Bachelor's").median);
-
-/* Panel A: bars */
-const amax = Math.max(...A.map(d => d.median));
+/* Panel A: bars (each bar carries its name, marker and value as text) */
+const A = D.panel_a, amax = Math.max(...A.map(d => d.median));
 $("#rows-a").innerHTML = ORDER.map(q => A.find(d => d.qual === q)).map(d =>
   `<div class="row" data-tip="${esc(d.qual)}: ${fmt(d.median)}<br>${nfmt(d.n)} graduates reporting income">
-     <span>${esc(d.qual)}</span><div class="bar"><div style="width:${d.median/amax*100}%;background:${cv(d.qual)}"></div></div>
+     <span>${icon(d.qual)}${esc(d.qual)}</span><div class="bar"><div style="width:${d.median/amax*100}%;background:${cv(d.qual)}"></div></div>
      <span class="num">${fmt(d.median)}</span></div>`).join("");
 
 /* generic line chart into an svg */
@@ -1045,13 +1055,13 @@ function lineChart(svg, series, xs, xlab, opts){
   for (const s of series) {
     const d = s.pts.map((p, i) => (i ? "L" : "M") + X(p.x) + "," + Y(p.y)).join("");
     g += `<path d="${d}" fill="none" stroke="${cv(s.k)}" stroke-width="2"/>`;
-    for (const p of s.pts) g += `<circle cx="${X(p.x)}" cy="${Y(p.y)}" r="${opts.r}" fill="${cv(s.k)}" stroke="var(--bg)" stroke-width="2"/><circle cx="${X(p.x)}" cy="${Y(p.y)}" r="12" fill="transparent" data-tip="${esc(s.k)}, ${esc(opts.tipx(p.x))}: ${fmt(p.y)}<br>${nfmt(p.n)} graduates reporting income"/>`;
+    for (const p of s.pts) g += mk(s.k, X(p.x), Y(p.y), opts.r, false) + `<circle cx="${X(p.x)}" cy="${Y(p.y)}" r="12" fill="transparent" data-tip="${esc(s.k)}, ${esc(opts.tipx(p.x))}: ${fmt(p.y)}<br>${nfmt(p.n)} graduates reporting income"/>`;
   }
   if (opts.rlab && !narrow) {
     /* direct labels at the right end, nudged apart so they never overlap */
     const lab = series.map(s => ({k: s.k, y: Y(s.pts[s.pts.length - 1].y), v: s.pts[s.pts.length - 1].y})).sort((a, b) => a.y - b.y);
     for (let i = 1; i < lab.length; i++) if (lab[i].y - lab[i - 1].y < 15) lab[i].y = lab[i - 1].y + 15;
-    for (const l of lab) g += `<text x="${W - m.r + 8}" y="${l.y + 4}" font-size="12" fill="var(--ink)">${esc(l.k.replace(" degree", ""))} ${fk(l.v)}</text>`;
+    for (const l of lab) g += `<text x="${W - m.r + 10}" y="${l.y + 4}" font-size="12" fill="var(--ink)">${esc(l.k.replace(" degree", ""))} ${fk(l.v)}</text>`;
   }
   svg.innerHTML = g;
 }
@@ -1069,20 +1079,17 @@ const cohorts = [...new Set(E.map(d => d.cohort))].sort();
 const eSeries = eKeys.map(k => ({k, pts: E.filter(d => d.qual === k).sort((a, b) => a.cohort - b.cohort).map(d => ({x: d.cohort, y: d.median, n: d.n}))}));
 legend($("#e-leg"), eKeys);
 const svgE = $("#fig-e svg");
-const drawE = () => lineChart(svgE, eSeries, cohorts, x => "'" + String(x).slice(2), {r: 3.5, every: 3, rlab: false, tipx: x => "class of " + x});
-const ch = k => { const p = eSeries.find(s => s.k === k).pts; const a = p[0], b = p[p.length - 1]; return {a, b, pct: Math.round((b.y / a.y - 1) * 100)}; };
-const eb = ch("Bachelor's"), em = ch("Master's"), ed = ch("Doctorate");
-const sg = v => (v > 0 ? "+" : "") + v + "%";
-$("#e-text").textContent = `After inflation, from the class of ${eb.a.x} to the class of ${eb.b.x}: bachelor's ${fmt(eb.a.y)} to ${fmt(eb.b.y)} (${sg(eb.pct)}), master's ${fmt(em.a.y)} to ${fmt(em.b.y)} (${sg(em.pct)}), doctorate ${fmt(ed.a.y)} to ${fmt(ed.b.y)} (${sg(ed.pct)}).`;
+const drawE = () => lineChart(svgE, eSeries, cohorts, x => "'" + String(x).slice(2), {r: 3.5, every: 3, rlab: true, tipx: x => "class of " + x});
 
-/* dot-plot helper: positions on a shared $ scale */
-function scale(lo, hi){ return v => (v - lo) / (hi - lo) * 100; }
+/* dot-plot helpers: positions on a shared $ scale */
+const scale = (lo, hi) => v => (v - lo) / (hi - lo) * 100;
 function axis(el, lo, hi, step){ const S = scale(lo, hi); let h = ""; for (let v = lo; v <= hi; v += step) h += `<span style="left:${S(v)}%">${fk(v)}</span>`; el.innerHTML = h; }
+const dotSvg = (k, left, hollow, tipHtml) => `<svg class="dot" width="18" height="18" viewBox="0 0 18 18" style="left:${left}%" data-tip="${tipHtml}">${mk(k, 9, 9, 6.3, hollow)}</svg>`;
 
 /* Panel C: field x level */
 const C = D.panel_c, cKeys = ["Bachelor's","Master's","Doctorate"];
 legend($("#c-leg"), cKeys);
-$("#c-leg").insertAdjacentHTML("beforeend", `<span><i class="h"></i>Fewer than 300 graduates</span>`);
+$("#c-leg").insertAdjacentHTML("beforeend", `<span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="vertical-align:-3px;margin-right:5px"><circle cx="8" cy="8" r="4.5" fill="var(--bg)" stroke="var(--mute)" stroke-width="2"/></svg>Hollow marker: fewer than 300 graduates</span>`);
 const fields = [...new Set(C.map(d => d.field))];
 const fmax = f => Math.max(...C.filter(d => d.field === f && d.median != null).map(d => d.median));
 fields.sort((a, b) => fmax(b) - fmax(a));
@@ -1091,21 +1098,21 @@ $("#rows-c").innerHTML = fields.map(f => {
   const ds = C.filter(d => d.field === f && d.median != null), vs = ds.map(d => d.median);
   const link = vs.length > 1 ? `<div class="link" style="left:${SC(Math.min(...vs))}%;width:${SC(Math.max(...vs)) - SC(Math.min(...vs))}%"></div>` : "";
   const dots = cKeys.map(k => ds.find(d => d.qual === k)).filter(Boolean).map(d =>
-    `<div class="dot${d.n < 300 ? " small" : ""}" style="left:${SC(d.median)}%;background:${cv(d.qual)};color:${cv(d.qual)}" data-tip="${esc(f)}<br>${esc(d.qual)}: ${fmt(d.median)}<br>${nfmt(d.n)} graduates reporting income"></div>`).join("");
+    dotSvg(d.qual, SC(d.median), d.n < 300, `${esc(f)}<br>${esc(d.qual)}: ${fmt(d.median)}<br>${nfmt(d.n)} graduates reporting income`)).join("");
   const sup = C.some(d => d.field === f && d.median == null) ? " (doctorate suppressed)" : "";
   return `<div class="frow"><span>${esc(f)}<span class="sub">${sup}</span></span><div class="track">${link}${dots}</div></div>`;
 }).join("");
 axis($("#axis-c"), cLo, cHi, 20000);
 
-/* Panel D: women vs men */
+/* Panel D: women and men, with both values printed */
 const Dg = D.panel_d, dLo = 40000, dHi = 140000, SD = scale(dLo, dHi);
+legend($("#d-leg"), ["Woman", "Man"], {"Woman": "Women", "Man": "Men"});
 $("#rows-d").innerHTML = ORDER.map(q => {
   const w = Dg.find(d => d.qual === q && d.gender === "Woman"), m = Dg.find(d => d.qual === q && d.gender === "Man");
-  const gap = m.median - w.median;
-  return `<div class="frow"><span>${esc(q)} <span class="sub">gap ${fmt(gap)}</span></span><div class="track">
-    <div class="link" style="left:${SD(w.median)}%;width:${SD(m.median) - SD(w.median)}%"></div>
-    <div class="dot" style="left:${SD(w.median)}%;background:var(--c-wom)" data-tip="${esc(q)}, women: ${fmt(w.median)}<br>${nfmt(w.n)} graduates"></div>
-    <div class="dot" style="left:${SD(m.median)}%;background:var(--c-man)" data-tip="${esc(q)}, men: ${fmt(m.median)}<br>${nfmt(m.n)} graduates"></div></div></div>`;
+  return `<div class="frow"><span>${esc(q)} <span class="sub">Women ${fmt(w.median)} · Men ${fmt(m.median)}</span></span><div class="track">
+    <div class="link" style="left:${SD(Math.min(w.median, m.median))}%;width:${Math.abs(SD(m.median) - SD(w.median))}%"></div>
+    ${dotSvg("Woman", SD(w.median), false, `${esc(q)}, women: ${fmt(w.median)}<br>${nfmt(w.n)} graduates`)}
+    ${dotSvg("Man", SD(m.median), false, `${esc(q)}, men: ${fmt(m.median)}<br>${nfmt(m.n)} graduates`)}</div></div>`;
 }).join("");
 axis($("#axis-d"), dLo, dHi, 20000);
 

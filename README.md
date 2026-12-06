@@ -69,6 +69,13 @@ flowchart LR
 Re-run 02 and 03 whenever 01 is re-run (e.g., after a StatCan revision).
 Run all scripts from this folder. Packages: readr, dplyr, tidyr, purrr, stringr, jsonlite, digest.
 
+## Design notes
+
+- The pages present data only: neutral titles, values, sources and method notes, with no interpretive text.
+- Colours use the Okabe-Ito colour-blind-safe palette. Each series also has its own marker shape
+  (diamond, circle, square, triangle, plus) and a direct or legend label, so colour is never the only cue.
+  Palettes were checked for colour-vision-deficiency separation with a validation script (light and dark modes).
+
 ## Website (GitHub Pages)
 
 GitHub Pages serves the `docs/` folder of the `main` branch as a website. The landing page
